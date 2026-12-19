@@ -23,7 +23,7 @@
       line-height: 1.65;
     }
     .wrap {
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
       padding: 48px 20px 64px;
     }
@@ -73,15 +73,15 @@
       margin-bottom: 20px;
     }
     .card h2 {
-      margin: 0 0 10px;
-      font-size: 1rem;
+      margin: 0 0 12px;
+      font-size: 0.95rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--accent);
     }
     .links {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
       gap: 10px;
     }
     a {
@@ -89,16 +89,127 @@
       text-decoration: none;
     }
     .link-btn {
-      display: block;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       padding: 10px 14px;
       border: 1px solid var(--border);
       border-radius: 8px;
       background: var(--bg);
       font-size: 0.92rem;
-      transition: border-color 0.15s ease;
+      transition: border-color 0.15s ease, color 0.15s ease;
     }
     .link-btn:hover {
       border-color: var(--accent);
+      color: #fff;
+    }
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      fill: currentColor;
+      color: var(--accent);
+    }
+    .archive-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .archive-head h2 {
+      margin: 0;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .filter-btn {
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+    .archive-empty {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      padding: 14px;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+    }
+    .entry-card {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      margin-bottom: 10px;
+    }
+    .entry-card:last-child { margin-bottom: 0; }
+    .entry-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .entry-id {
+      color: var(--accent);
+      font-weight: 600;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .entry-tag {
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 1px 8px;
+      color: var(--ink);
+    }
+    .entry-title {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .entry-question {
+      margin: 0 0 10px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .entry-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .post-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      font-size: 0.8rem;
+      color: var(--ink);
+    }
+    .post-chip:hover {
+      border-color: var(--accent);
+    }
+    .post-chip .icon {
+      width: 14px;
+      height: 14px;
     }
     footer {
       margin-top: 40px;
@@ -142,21 +253,156 @@
     <section class="card">
       <h2>Channels (@askingfurther)</h2>
       <div class="links">
-        <a class="link-btn" href="https://www.youtube.com/@askingfurther" rel="noopener">YouTube Shorts</a>
-        <a class="link-btn" href="https://bsky.app/profile/askingfurther.bsky.social" rel="noopener">Bluesky</a>
-        <a class="link-btn" href="https://x.com/askingfurther" rel="noopener">X (Twitter)</a>
-        <a class="link-btn" href="https://www.tiktok.com/@asking.further" rel="noopener">TikTok</a>
-        <a class="link-btn" href="https://www.reddit.com/user/askingfurther" rel="noopener">Reddit</a>
+        <a class="link-btn" href="https://www.youtube.com/@AskingFurther" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+          </svg>
+          <span>YouTube Shorts</span>
+        </a>
+        <a class="link-btn" href="https://bsky.app/profile/askingfurther.bsky.social" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 10.8c-1.1-2.1-4.1-6.1-6.9-8C2.4.9 1.3 1.4.8 1.9.2 2.5.1 3.7.2 4.5c.2 1.7 1 5.9 1.7 6.8 1.4 1.8 4.4 2.3 6.9 1.9-4.2.7-5.5 3.1-3.1 5.5 4.4 4.5 6.2-.9 6.3-1.6.1.7 1.9 6.1 6.3 1.6 2.4-2.4 1.1-4.8-3.1-5.5 2.5.4 5.5-.1 6.9-1.9.7-.9 1.5-5.1 1.7-6.8.1-.8 0-2-.6-2.6-.5-.5-1.6-1-4.3.9-2.8 1.9-5.8 5.9-6.9 8Z"/>
+          </svg>
+          <span>Bluesky</span>
+        </a>
+        <a class="link-btn" href="https://x.com/AskingFurther" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.4L2.8 2h6.5l4.4 5.9L18.9 2Zm-1.1 18h1.7L8.3 3.9H6.5L17.8 20Z"/>
+          </svg>
+          <span>X (Twitter)</span>
+        </a>
+        <a class="link-btn" href="https://www.tiktok.com/@asking.further" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2-2.7V9.2a6.1 6.1 0 1 0 5.2 6V8.5a7.3 7.3 0 0 0 4.2 1.3V6.6a4.2 4.2 0 0 1-4.2-4.6Z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+        <a class="link-btn" href="https://www.reddit.com/user/AskingFurther" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm5.8 11.2a1.6 1.6 0 0 1-.7 1.3c0 2-2.3 3.6-5.1 3.6s-5.1-1.6-5.1-3.6a1.6 1.6 0 0 1-.7-1.3 1.5 1.5 0 0 1 2.5-1.1 7.3 7.3 0 0 1 3-.8l.7-3.1 2.2.5a1.1 1.1 0 1 1-.2.7l-1.5-.3-.5 2.1a7.1 7.1 0 0 1 2.9.8 1.5 1.5 0 0 1 2.5 1.1ZM9.8 13.5a.9.9 0 1 0 .9.9.9.9 0 0 0-.9-.9Zm4.4 0a.9.9 0 1 0 .9.9.9.9 0 0 0-.9-.9Zm-4.6 2.5a.4.4 0 0 1 .6 0 2.9 2.9 0 0 0 3.6 0 .4.4 0 0 1 .6.6 3.7 3.7 0 0 1-4.8 0 .4.4 0 0 1 0-.6Z"/>
+          </svg>
+          <span>Reddit</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card" id="subjects">
+      <div class="archive-head">
+        <h2>Subjects Covered</h2>
+        <div class="filter-bar" role="group" aria-label="Filter subjects by pillar">
+          <button class="filter-btn active" data-pillar="all">All</button>
+          <button class="filter-btn" data-pillar="politics">Politics</button>
+          <button class="filter-btn" data-pillar="ai">AI</button>
+          <button class="filter-btn" data-pillar="ethics">Ethics</button>
+          <button class="filter-btn" data-pillar="morals">Morals</button>
+          <button class="filter-btn" data-pillar="religion">Religion</button>
+        </div>
+      </div>
+      <div id="archive-list">
+        <p class="archive-empty">
+          Entry #001 is on the way. Every subject we cover will be logged here with links to each platform's video and discussion.
+        </p>
       </div>
     </section>
 
     <footer>
       <span>&copy; Asking Further (@askingfurther)</span>
       <span>
+        <a href="./SUBJECTS.md">Archive Index</a> &middot;
         <a href="./privacy.html">Privacy Policy</a> &middot;
         <a href="./terms.html">Terms of Service</a>
       </span>
     </footer>
   </main>
+
+  <script>
+    const PLATFORM_META = {
+      youtube: {
+        label: 'YouTube',
+        svg: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>'
+      },
+      bluesky: {
+        label: 'Bluesky',
+        svg: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.1-2.1-4.1-6.1-6.9-8C2.4.9 1.3 1.4.8 1.9.2 2.5.1 3.7.2 4.5c.2 1.7 1 5.9 1.7 6.8 1.4 1.8 4.4 2.3 6.9 1.9-4.2.7-5.5 3.1-3.1 5.5 4.4 4.5 6.2-.9 6.3-1.6.1.7 1.9 6.1 6.3 1.6 2.4-2.4 1.1-4.8-3.1-5.5 2.5.4 5.5-.1 6.9-1.9.7-.9 1.5-5.1 1.7-6.8.1-.8 0-2-.6-2.6-.5-.5-1.6-1-4.3.9-2.8 1.9-5.8 5.9-6.9 8Z"/></svg>'
+      },
+      x: {
+        label: 'X',
+        svg: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.4L2.8 2h6.5l4.4 5.9L18.9 2Zm-1.1 18h1.7L8.3 3.9H6.5L17.8 20Z"/></svg>'
+      },
+      tiktok: {
+        label: 'TikTok',
+        svg: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2-2.7V9.2a6.1 6.1 0 1 0 5.2 6V8.5a7.3 7.3 0 0 0 4.2 1.3V6.6a4.2 4.2 0 0 1-4.2-4.6Z"/></svg>'
+      },
+      reddit: {
+        label: 'Reddit',
+        svg: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm5.8 11.2a1.6 1.6 0 0 1-.7 1.3c0 2-2.3 3.6-5.1 3.6s-5.1-1.6-5.1-3.6a1.6 1.6 0 0 1-.7-1.3 1.5 1.5 0 0 1 2.5-1.1 7.3 7.3 0 0 1 3-.8l.7-3.1 2.2.5a1.1 1.1 0 1 1-.2.7l-1.5-.3-.5 2.1a7.1 7.1 0 0 1 2.9.8 1.5 1.5 0 0 1 2.5 1.1ZM9.8 13.5a.9.9 0 1 0 .9.9.9.9 0 0 0-.9-.9Zm4.4 0a.9.9 0 1 0 .9.9.9.9 0 0 0-.9-.9Zm-4.6 2.5a.4.4 0 0 1 .6 0 2.9 2.9 0 0 0 3.6 0 .4.4 0 0 1 .6.6 3.7 3.7 0 0 1-4.8 0 .4.4 0 0 1 0-.6Z"/></svg>'
+      }
+    };
+
+    let allEntries = [];
+    let activePillar = 'all';
+
+    function escapeHtml(text) {
+      return String(text || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderArchive() {
+      const container = document.getElementById('archive-list');
+      const filtered = allEntries.filter(e =>
+        activePillar === 'all' || (e.pillars || []).map(p => p.toLowerCase()).includes(activePillar)
+      );
+      if (!filtered.length) {
+        const msg = allEntries.length
+          ? 'No published entries match this pillar yet.'
+          : 'Entry #001 is on the way. Every subject we cover will be logged here with links to each platform\'s video and discussion.';
+        container.innerHTML = `<p class="archive-empty">${msg}</p>`;
+        return;
+      }
+      container.innerHTML = filtered.map(entry => {
+        const pills = (entry.pillars || [])
+          .map(p => `<span class="entry-tag">${escapeHtml(p)}</span>`)
+          .join('');
+        const links = Object.entries(entry.posts || {})
+          .filter(([, url]) => Boolean(url))
+          .map(([platform, url]) => {
+            const meta = PLATFORM_META[platform] || { label: platform, svg: '' };
+            return `<a class="post-chip" href="${escapeHtml(url)}" rel="noopener">${meta.svg}<span>${escapeHtml(meta.label)}</span></a>`;
+          })
+          .join('');
+        return `
+          <article class="entry-card">
+            <div class="entry-meta">
+              <span class="entry-id">#${escapeHtml(entry.entry_id)}</span>
+              ${entry.published_date ? `<span>${escapeHtml(entry.published_date)}</span>` : ''}
+              ${pills}
+            </div>
+            <h3 class="entry-title">${escapeHtml(entry.title)}</h3>
+            ${entry.closing_question ? `<p class="entry-question">&ldquo;${escapeHtml(entry.closing_question)}&rdquo;</p>` : ''}
+            <div class="entry-links">${links}</div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activePillar = btn.dataset.pillar;
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderArchive();
+      });
+    });
+
+    fetch('./archive.json', { cache: 'no-store' })
+      .then(res => (res.ok ? res.json() : { entries: [] }))
+      .then(data => {
+        allEntries = Array.isArray(data.entries) ? data.entries : [];
+        renderArchive();
+      })
+      .catch(() => renderArchive());
+  </script>
 </body>
 </html>
