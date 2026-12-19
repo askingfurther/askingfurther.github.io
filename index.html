@@ -292,19 +292,13 @@
     <section class="card" id="subjects">
       <div class="archive-head">
         <h2>Subjects Covered</h2>
-        <div class="filter-bar" role="group" aria-label="Filter subjects by pillar">
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter subjects by pillar">
           <button class="filter-btn active" data-pillar="all">All</button>
-          <button class="filter-btn" data-pillar="politics">Politics</button>
-          <button class="filter-btn" data-pillar="ai">AI</button>
           <button class="filter-btn" data-pillar="ethics">Ethics</button>
-          <button class="filter-btn" data-pillar="morals">Morals</button>
-          <button class="filter-btn" data-pillar="religion">Religion</button>
         </div>
       </div>
       <div id="archive-list">
-        <p class="archive-empty">
-          Entry #001 is on the way. Every subject we cover will be logged here with links to each platform's video and discussion.
-        </p>
+        <p class="archive-empty">Coming Soon.</p>
       </div>
     </section>
 
@@ -353,16 +347,49 @@
         .replace(/"/g, '&quot;');
     }
 
+    const PILLAR_LABELS = {
+      all: 'All',
+      ethics: 'Ethics',
+      politics: 'Politics',
+      ai: 'AI',
+      morals: 'Morals',
+      religion: 'Religion'
+    };
+
+    function renderFilters() {
+      const bar = document.getElementById('filter-bar');
+      const activeSet = new Set(['all', 'ethics']);
+      allEntries.forEach(e => {
+        (e.pillars || []).forEach(p => {
+          const key = String(p).toLowerCase();
+          if (key) activeSet.add(key);
+        });
+      });
+      const ordered = ['all', 'ethics', 'politics', 'ai', 'morals', 'religion'].filter(k => activeSet.has(k));
+      activeSet.forEach(k => { if (!ordered.includes(k)) ordered.push(k); });
+
+      bar.innerHTML = ordered.map(k => {
+        const label = PILLAR_LABELS[k] || (k.charAt(0).toUpperCase() + k.slice(1));
+        const cls = k === activePillar ? 'filter-btn active' : 'filter-btn';
+        return `<button class="${cls}" data-pillar="${escapeHtml(k)}">${escapeHtml(label)}</button>`;
+      }).join('');
+
+      bar.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activePillar = btn.dataset.pillar;
+          renderFilters();
+          renderArchive();
+        });
+      });
+    }
+
     function renderArchive() {
       const container = document.getElementById('archive-list');
       const filtered = allEntries.filter(e =>
         activePillar === 'all' || (e.pillars || []).map(p => p.toLowerCase()).includes(activePillar)
       );
       if (!filtered.length) {
-        const msg = allEntries.length
-          ? 'No published entries match this pillar yet.'
-          : 'Entry #001 is on the way. Every subject we cover will be logged here with links to each platform\'s video and discussion.';
-        container.innerHTML = `<p class="archive-empty">${msg}</p>`;
+        container.innerHTML = '<p class="archive-empty">Coming Soon.</p>';
         return;
       }
       container.innerHTML = filtered.map(entry => {
@@ -391,18 +418,13 @@
       }).join('');
     }
 
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activePillar = btn.dataset.pillar;
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
-        renderArchive();
-      });
-    });
+    renderFilters();
 
     fetch('./archive.json', { cache: 'no-store' })
       .then(res => (res.ok ? res.json() : { entries: [] }))
       .then(data => {
         allEntries = Array.isArray(data.entries) ? data.entries : [];
+        renderFilters();
         renderArchive();
       })
       .catch(() => renderArchive());
