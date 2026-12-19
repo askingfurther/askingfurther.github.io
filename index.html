@@ -124,23 +124,73 @@
     .archive-head h2 {
       margin: 0;
     }
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
+    .dropdown {
+      position: relative;
+      display: inline-block;
     }
-    .filter-btn {
+    .dropdown-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       background: var(--bg);
-      color: var(--muted);
+      color: var(--ink);
       border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 0.78rem;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+    .dropdown-trigger:hover,
+    .dropdown-trigger[aria-expanded="true"] {
+      border-color: var(--accent);
+    }
+    .caret {
+      color: var(--accent);
+      font-size: 0.72rem;
+      line-height: 1;
+    }
+    .dropdown-menu {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 6px);
+      min-width: 170px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      z-index: 20;
+    }
+    .dropdown-menu[hidden] {
+      display: none;
+    }
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 10px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      color: var(--ink);
+      cursor: pointer;
+      user-select: none;
+    }
+    .dropdown-item:hover {
+      background: var(--bg);
+    }
+    .dropdown-item input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 14px;
+      height: 14px;
+      margin: 0;
       cursor: pointer;
     }
-    .filter-btn.active {
-      border-color: var(--accent);
-      color: var(--ink);
+    .dropdown-sep {
+      height: 1px;
+      background: var(--border);
+      margin: 4px 6px;
     }
     .archive-empty {
       margin: 0;
@@ -292,9 +342,12 @@
     <section class="card" id="subjects">
       <div class="archive-head">
         <h2>Subjects Covered</h2>
-        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter subjects by pillar">
-          <button class="filter-btn active" data-pillar="all">All</button>
-          <button class="filter-btn" data-pillar="ethics">Ethics</button>
+        <div class="dropdown" id="pillar-dropdown">
+          <button type="button" class="dropdown-trigger" id="dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            <span id="dropdown-label">Filter: All</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-menu" id="dropdown-menu" role="menu" hidden></div>
         </div>
       </div>
       <div id="archive-list">
@@ -337,7 +390,7 @@
     };
 
     let allEntries = [];
-    let activePillar = 'all';
+    let selectedPillars = new Set(['all']);
 
     function escapeHtml(text) {
       return String(text || '')
@@ -356,8 +409,22 @@
       religion: 'Religion'
     };
 
+    function updateDropdownLabel() {
+      const labelEl = document.getElementById('dropdown-label');
+      if (selectedPillars.has('all') || selectedPillars.size === 0) {
+        labelEl.textContent = 'Filter: All';
+        return;
+      }
+      const names = Array.from(selectedPillars).map(
+        k => PILLAR_LABELS[k] || (k.charAt(0).toUpperCase() + k.slice(1))
+      );
+      labelEl.textContent = names.length <= 2
+        ? `Filter: ${names.join(', ')}`
+        : `Filter: ${names.length} topics`;
+    }
+
     function renderFilters() {
-      const bar = document.getElementById('filter-bar');
+      const menu = document.getElementById('dropdown-menu');
       const activeSet = new Set(['all', 'ethics']);
       allEntries.forEach(e => {
         (e.pillars || []).forEach(p => {
@@ -368,25 +435,70 @@
       const ordered = ['all', 'ethics', 'politics', 'ai', 'morals', 'religion'].filter(k => activeSet.has(k));
       activeSet.forEach(k => { if (!ordered.includes(k)) ordered.push(k); });
 
-      bar.innerHTML = ordered.map(k => {
+      menu.innerHTML = ordered.map(k => {
         const label = PILLAR_LABELS[k] || (k.charAt(0).toUpperCase() + k.slice(1));
-        const cls = k === activePillar ? 'filter-btn active' : 'filter-btn';
-        return `<button class="${cls}" data-pillar="${escapeHtml(k)}">${escapeHtml(label)}</button>`;
+        const checked = selectedPillars.has(k) ? 'checked' : '';
+        const sep = k === 'all' ? '<div class="dropdown-sep" aria-hidden="true"></div>' : '';
+        return `
+          <label class="dropdown-item">
+            <input type="checkbox" value="${escapeHtml(k)}" ${checked} />
+            <span>${escapeHtml(label)}</span>
+          </label>${sep}
+        `;
       }).join('');
 
-      bar.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          activePillar = btn.dataset.pillar;
+      menu.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const val = cb.value;
+          if (val === 'all') {
+            selectedPillars = new Set(['all']);
+          } else {
+            selectedPillars.delete('all');
+            if (cb.checked) {
+              selectedPillars.add(val);
+            } else {
+              selectedPillars.delete(val);
+            }
+            if (selectedPillars.size === 0) {
+              selectedPillars.add('all');
+            }
+          }
           renderFilters();
           renderArchive();
         });
       });
+
+      updateDropdownLabel();
     }
+
+    (function wireDropdownEvents() {
+      const wrapper = document.getElementById('pillar-dropdown');
+      const trigger = document.getElementById('dropdown-trigger');
+      const menu = document.getElementById('dropdown-menu');
+
+      function setOpen(open) {
+        menu.hidden = !open;
+        trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      trigger.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        setOpen(menu.hidden);
+      });
+      menu.addEventListener('click', (ev) => ev.stopPropagation());
+      document.addEventListener('click', (ev) => {
+        if (!wrapper.contains(ev.target)) setOpen(false);
+      });
+      document.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Escape') setOpen(false);
+      });
+    })();
 
     function renderArchive() {
       const container = document.getElementById('archive-list');
       const filtered = allEntries.filter(e =>
-        activePillar === 'all' || (e.pillars || []).map(p => p.toLowerCase()).includes(activePillar)
+        selectedPillars.has('all') ||
+        (e.pillars || []).some(p => selectedPillars.has(String(p).toLowerCase()))
       );
       if (!filtered.length) {
         container.innerHTML = '<p class="archive-empty">Coming Soon.</p>';
