@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Asking Further — ?&gt; Reflective Journal</title>
+    <link>https://askingfurther.github.io/</link>
+    <description>Asking questions about all things. What's the next question? Reflective short-form essays on Politics, AI, Ethics, Morals, and Religion.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 22 Dec 2026 17:15:02 GMT</lastBuildDate>
+    <atom:link href="https://askingfurther.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://askingfurther.github.io/apple-touch-icon.png</url>
+      <title>Asking Further — ?&gt; Reflective Journal</title>
+      <link>https://askingfurther.github.io/</link>
+    </image>
+    <item>
+      <title>#001 — What Is Accountability?</title>
+      <link>https://askingfurther.github.io/#entry-001</link>
+      <guid isPermaLink="true">https://askingfurther.github.io/#entry-001</guid>
+      <pubDate>Tue, 22 Dec 2026 16:45:44 GMT</pubDate>
+      <category>Ethics</category>
+      <category>Morals</category>
+      <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;How can we help people learn to take accountability for themselves?&amp;rdquo;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Watch &amp;amp; discuss: &lt;a href="https://www.youtube.com/shorts/VNhT3Ai2Idc"&gt;YouTube&lt;/a&gt; &amp;middot; &lt;a href="https://bsky.app/profile/askingfurther.bsky.social/post/3n5biuafalw2v"&gt;Bluesky&lt;/a&gt; &amp;middot; &lt;a href="https://x.com/AskingFurther/status/2135414809881629097"&gt;X&lt;/a&gt; &amp;middot; &lt;a href="https://www.tiktok.com/@asking.further/video/7722165210877857054"&gt;TikTok&lt;/a&gt; &amp;middot; &lt;a href="https://www.reddit.com/user/AskingFurther/comments/1yr4mko/what_is_accountability/"&gt;Reddit&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Human reflections · AI-assisted voice &amp;amp; visuals.&lt;/small&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

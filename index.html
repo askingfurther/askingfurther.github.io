@@ -8,6 +8,25 @@
   <link rel="icon" href="./favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
   <meta name="description" content="Asking questions about all things. What's the next question? Reflective short-form essays on Politics, AI, Ethics, Morals, and Religion." />
+  <link rel="canonical" href="https://askingfurther.github.io/" />
+  <meta name="theme-color" content="#141518" />
+  <link rel="alternate" type="application/rss+xml" title="Asking Further — RSS Feed" href="https://askingfurther.github.io/feed.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Asking Further" />
+  <meta property="og:title" content="Asking Further — ?> Reflective Journal" />
+  <meta property="og:description" content="Asking questions about all things. What's the next question? Reflective short-form essays on Politics, AI, Ethics, Morals, and Religion." />
+  <meta property="og:url" content="https://askingfurther.github.io/" />
+  <meta property="og:image" content="https://askingfurther.github.io/og-card.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Asking Further (?>) reflective journal banner" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@AskingFurther" />
+  <meta name="twitter:title" content="Asking Further — ?> Reflective Journal" />
+  <meta name="twitter:description" content="Asking questions about all things. What's the next question? Reflective short-form essays on Politics, AI, Ethics, Morals, and Religion." />
+  <meta name="twitter:image" content="https://askingfurther.github.io/og-card.jpg" />
+  <meta name="twitter:image:alt" content="Asking Further (?>) reflective journal banner" />
   <style>
     :root {
       --bg: #141518;
@@ -358,6 +377,7 @@
     <footer>
       <span>&copy; Asking Further (@askingfurther)</span>
       <span>
+        <a href="./feed.xml">RSS Feed</a> &middot;
         <a href="./SUBJECTS.md">Archive Index</a> &middot;
         <a href="./privacy.html">Privacy Policy</a> &middot;
         <a href="./terms.html">Terms of Service</a>
@@ -516,7 +536,7 @@
           })
           .join('');
         return `
-          <article class="entry-card">
+          <article class="entry-card" id="entry-${escapeHtml(entry.entry_id)}">
             <div class="entry-meta">
               <span class="entry-id">#${escapeHtml(entry.entry_id)}</span>
               ${entry.published_date ? `<span>${escapeHtml(entry.published_date)}</span>` : ''}
