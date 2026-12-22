@@ -1,6 +1,25 @@
 {
   "brand": "Asking Further",
-  "updated_at": "2026-12-19T02:34:08.291911+00:00",
-  "count": 0,
-  "entries": []
+  "updated_at": "2026-12-22T16:45:44.186497+00:00",
+  "count": 1,
+  "entries": [
+    {
+      "entry_id": "001",
+      "slug": "001-what-is-accountability",
+      "title": "What Is Accountability?",
+      "pillars": [
+        "ethics",
+        "morals"
+      ],
+      "closing_question": "How can we help people learn to take accountability for themselves?",
+      "published_date": "2026-12-22",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/VNhT3Ai2Idc",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n5biuafalw2v",
+        "x": "https://x.com/AskingFurther/status/2135414809881629097",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7722165210877857054",
+        "reddit": "https://www.reddit.com/user/AskingFurther/comments/1yr4mko/what_is_accountability/"
+      }
+    }
+  ]
 }
