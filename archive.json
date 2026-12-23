@@ -1,8 +1,26 @@
 {
   "brand": "Asking Further",
-  "updated_at": "2026-12-22T17:15:02.579724+00:00",
-  "count": 1,
+  "updated_at": "2026-12-23T18:16:52.773056+00:00",
+  "count": 2,
   "entries": [
+    {
+      "entry_id": "002",
+      "slug": "002-what-is-mercy",
+      "title": "What Is Mercy?",
+      "pillars": [
+        "ethics",
+        "morals"
+      ],
+      "closing_question": "When should we show mercy to others?",
+      "published_date": "2026-12-23",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/DXTSBTZKUi4",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n5e4m3wpvb2f",
+        "x": "https://x.com/AskingFurther/status/2135796086405275725",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7722560360158367006",
+        "reddit": "https://www.reddit.com/user/AskingFurther/comments/1yrzwgg/what_is_mercy/"
+      }
+    },
     {
       "entry_id": "001",
       "slug": "001-what-is-accountability",
