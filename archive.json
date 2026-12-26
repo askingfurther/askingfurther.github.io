@@ -1,8 +1,26 @@
 {
   "brand": "Asking Further",
-  "updated_at": "2026-12-23T18:16:52.773056+00:00",
-  "count": 2,
+  "updated_at": "2026-12-26T23:11:07.468016+00:00",
+  "count": 3,
   "entries": [
+    {
+      "entry_id": "003",
+      "slug": "003-what-is-forgiveness",
+      "title": "What Is Forgiveness?",
+      "pillars": [
+        "ethics",
+        "morals"
+      ],
+      "closing_question": "Who benefits from forgiveness? and why?",
+      "published_date": "2026-12-26",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/prSISlM6YxU",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n5m7mllkdm2c",
+        "x": "https://x.com/AskingFurther/status/2136960703777186009",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7723753249697811742",
+        "reddit": "https://www.reddit.com/user/AskingFurther/comments/1yud0kt/what_is_forgiveness/"
+      }
+    },
     {
       "entry_id": "002",
       "slug": "002-what-is-mercy",
