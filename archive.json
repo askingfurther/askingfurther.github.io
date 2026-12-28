@@ -1,8 +1,26 @@
 {
   "brand": "Asking Further",
-  "updated_at": "2026-12-26T23:11:07.468016+00:00",
-  "count": 3,
+  "updated_at": "2026-12-28T01:22:25.649729+00:00",
+  "count": 4,
   "entries": [
+    {
+      "entry_id": "004",
+      "slug": "004-what-is-agency",
+      "title": "What Is Agency?",
+      "pillars": [
+        "ai",
+        "ethics"
+      ],
+      "closing_question": "How does giving a task to an employee differ from giving a task to an AI agent?",
+      "published_date": "2026-12-28",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/1WGBk-fQv4k",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n5owpbmvp52l",
+        "x": "https://x.com/AskingFurther/status/2137353027837435970",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7724157799294323999",
+        "reddit": "https://www.reddit.com/user/AskingFurther/comments/1yv87zz/what_is_agency/"
+      }
+    },
     {
       "entry_id": "003",
       "slug": "003-what-is-forgiveness",
