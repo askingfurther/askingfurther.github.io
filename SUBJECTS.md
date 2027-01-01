@@ -1,11 +1,13 @@
 # Asking Further — Covered Subjects & Post Index
 
-*Last updated: 2026-12-28 · Total entries logged: 5*
+*Last updated: 2027-01-01 · Total entries logged: 7*
 
 This index is generated automatically by `pipeline/sync_archive.py` from `episodes/*/script.json` and `episodes/*/publish_log.json`.
 
 | Entry | Date | Pillars | Subject | Closing Question | Posts |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `#007` | 2026-12-31 | Ethics, Morals | What Is Integrity? | What tests your integrity the most? | [YouTube](https://www.youtube.com/shorts/OZzzK_GmjY8) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5wuwgy2be2h) · [X](https://x.com/AskingFurther/status/2138502113454174214) · [TikTok](https://www.tiktok.com/@asking.further/video/7725336699047398687) |
+| `#006` | 2026-12-29 | Ethics, Morals | What Is Authenticity? | How does changing yourself affect the real you? | [YouTube](https://www.youtube.com/shorts/yaF47147800) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5t26f5hrz2c) · [X](https://x.com/AskingFurther/status/2137945821568253964) · [TikTok](https://www.tiktok.com/@asking.further/video/7724762774269676831) · [Reddit](https://www.reddit.com/user/AskingFurther/comments/1ywk3h5/what_is_authenticity/) |
 | `#005` | 2026-12-28 | Ethics, Morals | What Is Intent? | When negative impacts outweigh intent, how should we proceed? | [YouTube](https://www.youtube.com/shorts/K-292Aypv_w) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5qyg7j2ll2v) · [X](https://x.com/AskingFurther/status/2137648735417213277) · [TikTok](https://www.tiktok.com/@asking.further/video/7724458770100686094) · [Reddit](https://www.reddit.com/user/AskingFurther/comments/1yvw78b/what_is_intent/) |
 | `#004` | 2026-12-28 | Ai, Ethics | What Is Agency? | How does giving a task to an employee differ from giving a task to an AI agent? | [YouTube](https://www.youtube.com/shorts/1WGBk-fQv4k) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5owpbmvp52l) · [X](https://x.com/AskingFurther/status/2137353027837435970) · [TikTok](https://www.tiktok.com/@asking.further/video/7724157799294323999) · [Reddit](https://www.reddit.com/user/AskingFurther/comments/1yv87zz/what_is_agency/) |
 | `#003` | 2026-12-26 | Ethics, Morals | What Is Forgiveness? | Who benefits from forgiveness? and why? | [YouTube](https://www.youtube.com/shorts/prSISlM6YxU) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5m7mllkdm2c) · [X](https://x.com/AskingFurther/status/2136960703777186009) · [TikTok](https://www.tiktok.com/@asking.further/video/7723753249697811742) · [Reddit](https://www.reddit.com/user/AskingFurther/comments/1yud0kt/what_is_forgiveness/) |

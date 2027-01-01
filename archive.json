@@ -1,8 +1,43 @@
 {
   "brand": "Asking Further",
-  "updated_at": "2026-12-28T20:48:18.074791+00:00",
-  "count": 5,
+  "updated_at": "2027-01-01T02:25:32.184320+00:00",
+  "count": 7,
   "entries": [
+    {
+      "entry_id": "007",
+      "slug": "007-what-is-integrity",
+      "title": "What Is Integrity?",
+      "pillars": [
+        "ethics",
+        "morals"
+      ],
+      "closing_question": "What tests your integrity the most?",
+      "published_date": "2026-12-31",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/OZzzK_GmjY8",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n5wuwgy2be2h",
+        "x": "https://x.com/AskingFurther/status/2138502113454174214",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7725336699047398687"
+      }
+    },
+    {
+      "entry_id": "006",
+      "slug": "006-what-is-authenticity",
+      "title": "What Is Authenticity?",
+      "pillars": [
+        "ethics",
+        "morals"
+      ],
+      "closing_question": "How does changing yourself affect the real you?",
+      "published_date": "2026-12-29",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/yaF47147800",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n5t26f5hrz2c",
+        "x": "https://x.com/AskingFurther/status/2137945821568253964",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7724762774269676831",
+        "reddit": "https://www.reddit.com/user/AskingFurther/comments/1ywk3h5/what_is_authenticity/"
+      }
+    },
     {
       "entry_id": "005",
       "slug": "005-what-is-intent",
