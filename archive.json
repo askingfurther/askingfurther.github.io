@@ -1,8 +1,25 @@
 {
   "brand": "Asking Further",
-  "updated_at": "2027-01-01T02:25:32.184320+00:00",
-  "count": 7,
+  "updated_at": "2027-01-01T22:45:44.481880+00:00",
+  "count": 8,
   "entries": [
+    {
+      "entry_id": "008",
+      "slug": "008-what-is-loyalty",
+      "title": "What Is Loyalty?",
+      "pillars": [
+        "ethics",
+        "morals"
+      ],
+      "closing_question": "Do you deliberately and consciously decide who to be loyal to?",
+      "published_date": "2027-01-01",
+      "posts": {
+        "youtube": "https://www.youtube.com/shorts/9YvcZhLbsWo",
+        "bluesky": "https://bsky.app/profile/askingfurther.bsky.social/post/3n63b7idghw2y",
+        "x": "https://x.com/AskingFurther/status/2139129435341410559",
+        "tiktok": "https://www.tiktok.com/@asking.further/video/7725973675471637791"
+      }
+    },
     {
       "entry_id": "007",
       "slug": "007-what-is-integrity",

@@ -1,11 +1,12 @@
 # Asking Further — Covered Subjects & Post Index
 
-*Last updated: 2027-01-01 · Total entries logged: 7*
+*Last updated: 2027-01-01 · Total entries logged: 8*
 
 This index is generated automatically by `pipeline/sync_archive.py` from `episodes/*/script.json` and `episodes/*/publish_log.json`.
 
 | Entry | Date | Pillars | Subject | Closing Question | Posts |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `#008` | 2027-01-01 | Ethics, Morals | What Is Loyalty? | Do you deliberately and consciously decide who to be loyal to? | [YouTube](https://www.youtube.com/shorts/9YvcZhLbsWo) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n63b7idghw2y) · [X](https://x.com/AskingFurther/status/2139129435341410559) · [TikTok](https://www.tiktok.com/@asking.further/video/7725973675471637791) |
 | `#007` | 2026-12-31 | Ethics, Morals | What Is Integrity? | What tests your integrity the most? | [YouTube](https://www.youtube.com/shorts/OZzzK_GmjY8) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5wuwgy2be2h) · [X](https://x.com/AskingFurther/status/2138502113454174214) · [TikTok](https://www.tiktok.com/@asking.further/video/7725336699047398687) |
 | `#006` | 2026-12-29 | Ethics, Morals | What Is Authenticity? | How does changing yourself affect the real you? | [YouTube](https://www.youtube.com/shorts/yaF47147800) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5t26f5hrz2c) · [X](https://x.com/AskingFurther/status/2137945821568253964) · [TikTok](https://www.tiktok.com/@asking.further/video/7724762774269676831) · [Reddit](https://www.reddit.com/user/AskingFurther/comments/1ywk3h5/what_is_authenticity/) |
 | `#005` | 2026-12-28 | Ethics, Morals | What Is Intent? | When negative impacts outweigh intent, how should we proceed? | [YouTube](https://www.youtube.com/shorts/K-292Aypv_w) · [Bluesky](https://bsky.app/profile/askingfurther.bsky.social/post/3n5qyg7j2ll2v) · [X](https://x.com/AskingFurther/status/2137648735417213277) · [TikTok](https://www.tiktok.com/@asking.further/video/7724458770100686094) · [Reddit](https://www.reddit.com/user/AskingFurther/comments/1yvw78b/what_is_intent/) |
